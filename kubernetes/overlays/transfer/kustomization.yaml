@@ -1,8 +1,10 @@
 images:
 - name: ghcr.io/lsst-dm/transfer-raw
-  newTag: "tickets-DM-51490"
+  newTag: "tickets-DM-56812"
+#  newTag: "tickets-DM-51490"
 - name: ghcr.io/lsst-dm/transfer-non-raw
-  newTag: "tickets-DM-51490"
+  newTag: "tickets-DM-56812"
+#  newTag: "tickets-DM-51490"
 
 namespace: transfer
 
@@ -13,6 +15,8 @@ resources:
 
 configMapGenerator:
 - name: transfer-raw-config
+  # options:
+  #   disableNameSuffixHash: true
   files:
   - cfg/config_raw.yaml
   - cfg/rucio.cfg
